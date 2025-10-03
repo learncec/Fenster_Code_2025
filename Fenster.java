@@ -56,9 +56,16 @@ public class Fenster
     {
         return kippbar;
     }
-       
+    
+    //ifAbfrage, kippbar oder nicht kippbar
     public void printFenster()
     {
-        System.out.println("Das Material des Fensters ist: " + material + ", der Preis dafür ist: " + preis + " und, ist es kippbar?: " + kippbar + ".");
+        if(kippbar == true )
+        {
+        System.out.println("Das Material des Fensters ist: " + material + ", der Preis dafür ist: " + preis + " und, ist es kippbar.");
+        }
+        else {
+        System.out.println("Das Material des Fensters ist: " + material + ", der Preis dafür ist: " + preis + " und, ist nicht kippbar.");
+        }
     }
 }
